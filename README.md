@@ -98,15 +98,6 @@ Machine-Learning/
 │
 └── README.md
 ```
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone <your-repository-url>
-```
-
 Navigate to the project directory:
 
 ```bash
